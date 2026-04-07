@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Gopal 👋
 
-<!--
-**GOPAAL03/GOPAAL03** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Aspiring Data Scientist  
+📊 I Make Data Speak 
 
-Here are some ideas to get you started:
+## 🧠 About Me
+- 🎓 From Arts to Data Science 🚀  
+- 🌱 Currently learning Python, SQL & Machine Learning  
+- 💡 Passionate about Data Analysis & Problem Solving  
+- 🎯 Goal: Become a Data Scientist
+- 
+## 🚀 Skills
+- Python
+- SQL
+- Pandas, NumPy
+- Data Analysis
+- Machine Learning (Basics)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📁 Projects
+🔹 Sales Data Analysis  
+🔹 Student Performance Analysis  
+🔹 ML Prediction Model  
+
+## 📫 Connect with me
+LinkedIn: (gopal-panda-4ab17a283)
